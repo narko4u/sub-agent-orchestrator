@@ -129,4 +129,4 @@ See `docs/architecture.md` for the full deep-dive on:
 
 ---
 
-*Built by Empire Labs Pty Ltd — Eddie Wade, CEO; Sovereign, Architect*
+*Built by Empire Labs Pty Ltd — Security Division*
